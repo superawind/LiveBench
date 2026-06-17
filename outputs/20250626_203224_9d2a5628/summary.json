@@ -1,0 +1,19 @@
+{
+    "task_id": "9d2b0da2-5289-11f0-9fd2-6a1342fb7072",
+    "task_name": "dingo",
+    "eval_group": "3H",
+    "input_path": "/code/zhaoxudong03/evaluation/dingo/test/data/test_3h_jsonl.jsonl",
+    "output_path": "outputs/20250626_203224_9d2a5628",
+    "create_time": "20250626_203224",
+    "finish_time": "20250626_203252",
+    "score": 0.0,
+    "num_good": 0,
+    "num_bad": 2,
+    "total": 2,
+    "type_ratio": {
+        "QUALITY_BAD": 1.0
+    },
+    "name_ratio": {
+        "QUALITY_BAD-ConvertJsonError": 1.0
+    }
+}
